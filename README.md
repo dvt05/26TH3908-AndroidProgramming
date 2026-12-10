@@ -2,3 +2,4 @@
 
 - `Bai01_HelloAndroid`
 - `Bai02_TinhTong`
+- `Bai03_SoHocDonGian`
