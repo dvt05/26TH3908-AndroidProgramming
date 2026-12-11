@@ -1,5 +1,10 @@
 # 26TH3908-AndroidProgramming
 
-- `Bai01_HelloAndroid`
-- `Bai02_TinhTong`
-- `Bai03_SoHocDonGian`
+## Bai01_HelloAndroid
+<img src="images/bai01.jpg" width="250" />
+
+## Bai02_TinhTong
+<img src="images/bai02.jpg" width="250" />
+
+## Bai03_SoHocDonGian
+<img src="images/bai03.jpg" width="250" />
