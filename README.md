@@ -8,3 +8,6 @@
 
 ## Bai03_SoHocDonGian
 <img src="images/bai03.jpg" width="250" />
+
+## Bai04_TinhBMI
+<img src="images/bai04.jpg" width="250" />
